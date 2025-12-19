@@ -1,0 +1,5 @@
+print('Informe a seguir o dia que você nasceu.')
+dia = input('Dia: ')
+mes = input('Mês: ')
+ano = input('Ano: ')
+print('Você nasceu no dia', dia, 'de', mes, 'de', ano, '. Correto?')

@@ -1,0 +1,5 @@
+times = ('Flamengo', 'Cruzeiro', 'Palmeiras', 'Bahia', 'Mirassol', 'Bragantino', 'Botafogo', 'São Paulo', 'Fluminense', 'Atlético-MG', 'Ceará', 'Corinthians', 'Internacional', 'Grêmio', 'Santos', 'Vitória', 'Vasco', 'Fortaleza', 'Juventude', 'Chapecoense')
+print(f'\033[1;33m- Os 5 primeiro colocados são:\033[m {times[0:5]}')
+print(f'\033[1;33m- Os útimos 4 colocados da tabela são:\033[m {times[-4:]}')
+print(f'\033[1;33m- os Times em ordem alfabética:\033[m {sorted(times)}')
+print(f'\033[1;33m- O time da chapecoense está em \033[1;31m{times.index("Chapecoense") + 1}° \033[1;33mlugar na tabela  ')
